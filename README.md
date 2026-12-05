@@ -103,7 +103,9 @@ VoIP-powered CRM — REST APIs for booking & staff management, React frontend wi
 
 ## Open Source
 
-**[medusajs/medusa](https://github.com/medusajs/medusa)** <sub>(37k ★ commerce platform)</sub> — Reported [#17755](https://github.com/medusajs/medusa/issues/17755): the admin user-edit form silently swallowed server errors. Traced the root cause through the form, mutation hook and query client; the analysis was adopted upstream and the fix merged the same day ([#17756](https://github.com/medusajs/medusa/pull/17756)).
+**[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** <sub>(100k+ ★ whiteboard)</sub> — Authored [PR #12591](https://github.com/excalidraw/excalidraw/pull/12591): restored hints on mobile (lost in a layout redesign) with a touch-specific multi-point hint, scoped to the bottom bar and covered by new tests. Investigation shared on [#1007](https://github.com/excalidraw/excalidraw/issues/1007).
+
+**[medusajs/medusa](https://github.com/medusajs/medusa)** <sub>(37k ★ commerce platform)</sub> — Reported [#17755](https://github.com/medusajs/medusa/issues/17755): the admin user-edit form silently swallowed server errors. Traced the root cause through the form, mutation hook and query client; the analysis was adopted upstream and the fix merged the same day ([#17756](https://github.com/medusajs/medusa/pull/17756)). Followed up with [#17771](https://github.com/medusajs/medusa/issues/17771), the same failure pattern across six more admin forms — also fixed upstream the same day.
 
 <br/>
 
