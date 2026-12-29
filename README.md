@@ -103,7 +103,14 @@ VoIP-powered CRM — REST APIs for booking & staff management, React frontend wi
 
 ## Open Source
 
-**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50k+ ★ scheduling platform)</sub> — Three authored PRs: [#30676](https://github.com/calcom/cal.diy/pull/30676) made the booking page's duration picker keyboard-accessible (WCAG), [#30677](https://github.com/calcom/cal.diy/pull/30677) fixed private links expiring at midnight UTC instead of the host's end of day, and [#30833](https://github.com/calcom/cal.diy/pull/30833) fixed business-day helpers returning non-business days at week boundaries. Each PR added the module's first unit tests (21 cases total, verified across timezones).
+**[calcom/cal.diy](https://github.com/calcom/cal.diy)** <sub>(50k+ ★ scheduling platform)</sub> — Six authored PRs, each adding the module's first unit tests (42 cases total, every regression verified to fail without the fix):
+
+- [#30676](https://github.com/calcom/cal.diy/pull/30676) — made the booking page's duration picker keyboard-accessible (WCAG)
+- [#30677](https://github.com/calcom/cal.diy/pull/30677) — private links expired at midnight UTC instead of the host's end of day
+- [#30833](https://github.com/calcom/cal.diy/pull/30833) — business-day helpers returned non-business days at week boundaries
+- [#30835](https://github.com/calcom/cal.diy/pull/30835) — `Switch` silently discarded a caller's `id`, leaving 13 call sites' labels pointing at nothing
+- [#30836](https://github.com/calcom/cal.diy/pull/30836) — an `aria-hidden` wrapper hid the entire booking confirmation from screen readers
+- [#30837](https://github.com/calcom/cal.diy/pull/30837) — localized email dates read "montag, märz 1, 2027"; replaced a misuse of the translation function with `Intl.DateTimeFormat`, fixing all 44 locales
 
 **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** <sub>(100k+ ★ whiteboard)</sub> — Authored [PR #12591](https://github.com/excalidraw/excalidraw/pull/12591): restored hints on mobile (lost in a layout redesign) with a touch-specific multi-point hint, scoped to the bottom bar and covered by new tests. Investigation shared on [#1007](https://github.com/excalidraw/excalidraw/issues/1007).
 
